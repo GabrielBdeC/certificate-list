@@ -2,7 +2,7 @@
 
 This repository contains my professional development certificates and participations in research and events.
 
-## Courses - 575h 43min
+## Courses - 842h 43min
 
 - [Build a Microservice with Go](courses/build-a-microservice-with-go.pdf) — 1h 40min
 - [Choose Your Go Framework: Chi, FastHTTP, Fiber, Echo, Gin, Go Kratos](courses/choose-your-go-framework-chi-router-fasthttp-fiber-echo-gin-gonic-go-kratos.pdf) — 1h 01min
@@ -10,6 +10,7 @@ This repository contains my professional development certificates and participat
 - [C II](courses/alura.pdf) — 8h
 - [Classic Games I](courses/alura.pdf) — 6h
 - [Classic Games II](courses/alura.pdf) — 4h
+- [Computer Architecture](courses/arquitetura-de-computadores.pdf) — 96h
 - [Database](courses/banco-de-dados.pdf) — 93h
 - [Discover CSS](courses/descubra-o-css.pdf) — 1h 37min
 - [Discover SQL](courses/descubra-o-sql.pdf) — 1h 30min
@@ -29,6 +30,7 @@ This repository contains my professional development certificates and participat
 - [Learning TypeScript](courses/learning-typescript.pdf) — 1h 08min
 - [Logic Programming I](courses/alura.pdf) — 16h
 - [Logic Programming II](courses/alura.pdf) — 10h
+- [Networks and Security](courses/redes-e-seguranca.pdf) — 171h
 - [Python I](courses/alura.pdf) — 12h
 - [Python II](courses/alura.pdf) — 12h
 - [Python OOP I](courses/alura.pdf) — 12h
